@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Video files (input/output)
+input/
+output/
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Temp files
+*.json
+/tmp/
